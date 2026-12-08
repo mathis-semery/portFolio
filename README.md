@@ -1,6 +1,6 @@
 # 💼 Portfolio — Mathis Semery
 
-> Mon portfolio : étudiant **BTS SIO option SLAM**, en alternance comme **développeur au Ministère des Armées**.
+> Mon portfolio : étudiant en **Bachelor Architecture Logicielle à l'ESGI**, en alternance comme **développeur au Ministère des Armées**.
 
 ### 👉 [Voir le site en ligne](https://mathis-semery.github.io/portFolio/)
 
@@ -12,10 +12,9 @@
 ## 📄 Contenu
 
 - **À propos** : présentation et objectifs
-- **Parcours** : Bac STI2D, BTS SIO SLAM, alternance
+- **Parcours** : Bac STI2D, BTS SIO SLAM, Bachelor à l'ESGI, alternance
 - **Compétences** : Java/JavaFX, PHP/Symfony, SQL, HTML/CSS/JS, Python, Appian
 - **Projets** : HSP (desktop JavaFX et web Symfony), application interne Appian
-- **Veille technologique** : Appian, IA et Appian Edge
 - **Documents** : CV et tableau de synthèse E5
 
 ## 🛠️ Technique
