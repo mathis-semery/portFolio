@@ -12,14 +12,15 @@
 ## 📄 Contenu
 
 - **À propos** : présentation et objectifs
-- **Parcours** : Bac STI2D, BTS SIO SLAM, Bachelor à l'ESGI, alternance
-- **Compétences** : Java/JavaFX, PHP/Symfony, SQL, HTML/CSS/JS, Python, Appian
-- **Projets** : HSP (desktop JavaFX et web Symfony), application interne Appian
+- **Parcours** : Bac STI2D, BTS SIO SLAM (obtenu), Bachelor Architecture Logicielle à l'ESGI, alternance
+- **Compétences** : Java/JavaFX, PHP/Symfony, Python/Flask, SQL (MySQL, PostgreSQL), Docker, Linux, Appian
+- **Projets** : NovaCart (Docker), GDH Console / HSP (Symfony), HSP Urgences (JavaFX), gestion d'aéroport, gestion de zoo, guide LAMP, application interne Appian et autres TP
+- **Veille** : Appian, IA & Appian Edge
 - **Documents** : CV et tableau de synthèse E5
 
 ## 🛠️ Technique
 
-Site statique en un seul fichier (`index.html`), sans framework : HTML, CSS (variables, animations, design responsive) et JavaScript (fond animé à particules, curseur personnalisé). Il est hébergé gratuitement avec **GitHub Pages**.
+Site statique en un seul fichier (`index.html`), sans framework : HTML, CSS (variables, grilles, design responsive) et un peu de JavaScript (filtres de projets, animations au scroll, menu mobile). Il est hébergé gratuitement avec **GitHub Pages**.
 
 ---
 
